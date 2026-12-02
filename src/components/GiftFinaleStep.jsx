@@ -4,7 +4,7 @@ import { launchConfettiBurst } from '../utils/confetti';
 import { playBirthdayFanfare, playPopSound } from '../utils/sound';
 
 const FINALE_QUOTES = [
-  'En life la nee vandhadhula irundhu, enakku happiness-na enna nu innum azhaga purinjukiten ❤️. Nee enakku just oru person illa chlm, nee en heart ku romba special aana oru feeling dear 🫂🫀. Un kooda pesura ovvoru momentum, sirikura ovvoru second-um enakku romba precious. Sometimes words-la solla mudiyadha alavukku unna care panren 🫶🥰, love panren Un life-la evlo kastam vandhalum, naan un pakkathula irukanum nu dhan always wish pandran. un face la irukura andha cute smile eppovume apdiye irukkanum Happy Birthday once again thangam 🥰😘• Un dreams ellam nijamaaganum, unakku pidicha madhiri beautiful-ah life irukkanum And most importantly... nee eppovume happy-ah irukanum, because your happiness means a lot to me. Love you so much Babbyyy..🫂🫀🫠🤌🫶🥰😘',
+  'En life la nee vandhadhula irundhu, enakku happiness-na enna nu innum azhaga purinjukiten ❤️. Nee enakku just oru person illa chlm, nee en heart ku romba special aana oru feeling dear 🫂🫀. Un kooda pesura ovvoru momentum, sirikura ovvoru second-um enakku romba precious. Sometimes words-la solla mudiyadha alavukku unna care pandran 🫶🥰 love pandran,  un face la irukura andha cute smile eppovume apdiye irukkanum Happy Birthday once again thangam 🥰😘• Un dreams ellam nijamaaganum, unakku pidicha madhiri beautiful-ah life irukkanum And most importantly... nee eppovume happy-ah irukanum, because your happiness means a lot to me. Love you so much Babbyyy..🫂🫀🫠🤌🫶🥰😘',
   
 ];
 
