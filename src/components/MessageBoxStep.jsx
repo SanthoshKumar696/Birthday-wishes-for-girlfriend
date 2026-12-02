@@ -4,7 +4,7 @@ import { playPopSound, playUnlockChime } from '../utils/sound';
 
 const ENVELOPE_QUOTES = [
   {
-    title: 'Golden Birthday Quote ✨',
+    title: 'Happy Birthday My Love M💖P ✨',
     body: 'You are my Princess today, ✨ tomorrow and forever.No one can ever take your place in my heart💖.',
     sign: '— My love 💖',
   },
