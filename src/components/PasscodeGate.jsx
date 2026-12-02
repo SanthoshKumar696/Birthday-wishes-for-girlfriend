@@ -38,7 +38,7 @@ export default function PasscodeGate({ onUnlock, soundEnabled }) {
         }, 480);
       } else {
         setStatus('error');
-        setStatusMessage('Wrong passcode! Try default 0407');
+        setStatusMessage('Wrong passcode! Try Again');
         playErrorSound(soundEnabled);
         setTimeout(() => {
           setPin('');

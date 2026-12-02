@@ -1,5 +1,6 @@
 import { launchConfettiBurst } from '../utils/confetti';
 import { playPopSound } from '../utils/sound';
+import girlImage from '../assets/praveen.jpeg';
 
 const GREETING_MESSAGES = [
   {
@@ -88,7 +89,7 @@ export default function RoseBouquetStep({ onNext, onBack, soundEnabled }) {
         >
           <span className="bouquet-ring">
             <img
-              src="/src/assets/praveen.jpeg"
+              src={girlImage}
               alt="Vibrant colorful bouquet of blooming pink, peach, and lavender roses wrapped in satin ribbon"
               width={260}
               height={260}
